@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f1014;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #b0b0b0;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: cursive;
+}
+.nav-links a:hover{
+    border-bottom: 1px solid #2ed573;
+    color: #2ed573;
+    transform: scale(1.05);
+}
+.buttons-1 {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-family: cursive;
+}
+.login-btn:hover{
+    border-bottom: 1px solid #2ed573;
+    color: #2ed573;
+}
+.demo-btn {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-family: cursive;
+}
+.demo-btn:hover{
+    border-bottom: 1px solid #2ed573;
+    color: #2ed573;
+    transform: scale(1.0.5);
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.header-text {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.header-text h1 {
+    font-size: 42px;
+    margin-bottom: 23px;
+}
+
+.header-text p {
+    color: #888;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.login-02 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 900px;
+}
+
+.form-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 22px;
+    background-color: #1a1c23;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #555;
+}
+.btn-1{
+font-size: 15px;
+width:70px;
+border-radius: 5px;
+border:1px solid white;
+position: relative;
+bottom:46px;
+left:80%;
+background-color:#1a1c23;
+color: white;
+padding-bottom: 2px;
+cursor: pointer;
+}
+
+.btn-1:hover{
+    background-color: #000000;;
+}
+.signup-btn {
+    width: 100%;
+    padding: 22px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #2ed573, #eccc68);
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    align-items: center;
+}
+
+.divider {
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 300;
+}
+
+.social-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #0f1014;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-left: 20px;
+    position: relative;
+    border-radius: 8px;
+    border: 2px solid transparent;
+    background-image: linear-gradient(#0f1014, #0f1014),
+        linear-gradient(90deg, #2ed573, #eccc68);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+}
+
+.social-btn i {
+    font-size: 29px;
+}
+
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .login-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .divider {
+        display: none;
+    }
+
+    .header-text h1 {
+        font-size: 28px;
+    }
+}
